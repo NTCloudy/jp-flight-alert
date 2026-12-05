@@ -1,0 +1,110 @@
+{
+ "cooldown_until": "2026-11-26T09:24+08:00",
+ "digest_last_date": null,
+ "email_error": {
+  "at": "2026-12-01T07:47+08:00",
+  "error": "SMTPServerDisconnected: Connection unexpectedly closed"
+ },
+ "fail_streak": 0,
+ "fp_exact": "[{\"arrive_ideal\": 840, \"arrive_latest\": 1110, \"depart_earliest\": 600, \"depart_latest\": 840}, {\"arrive_ideal\": 1080, \"arrive_latest\": 1200, \"depart_earliest\": 780, \"depart_latest\": 930}, [\"AK\", \"BX\", \"D7\", \"FD\", \"GK\", \"IJ\", \"IT\", \"JQ\", \"LJ\", \"MM\", \"RS\", \"SL\", \"TR\", \"TW\", \"UO\", \"VJ\", \"VZ\", \"Z2\", \"ZE\", \"ZG\"], true, 2]",
+ "fp_server": "[[10, 14, 18], [13, 15, 20], [\"AK\", \"BX\", \"D7\", \"FD\", \"GK\", \"IJ\", \"IT\", \"JQ\", \"LJ\", \"MM\", \"RS\", \"SL\", \"TR\", \"TW\", \"UO\", \"VJ\", \"VZ\", \"Z2\", \"ZE\", \"ZG\"], true, 2]",
+ "health_alert_at": null,
+ "last_run": "2026-12-05T09:21+08:00",
+ "last_scan": null,
+ "last_scan_ok": null,
+ "notified": {},
+ "promo_checked_at": "2026-12-05T17:46+08:00",
+ "promo_initialized": true,
+ "promo_pending": [],
+ "promo_recent": [],
+ "promo_seen": {},
+ "rate_limit_streak": 0,
+ "routes": {},
+ "scan_log": [],
+ "verify_cache": {
+  "TPE-CTS|2027-05-01|2027-05-05": {
+   "at": "2026-12-05T09:21+08:00",
+   "cal_total": 31596,
+   "deal": {
+    "adults": 2,
+    "back": {
+     "airline": "FD",
+     "arr": "18:00",
+     "dep": "14:40",
+     "flight": "FD243",
+     "from": "CTS",
+     "to": "TPE"
+    },
+    "days": 5,
+    "dep": "2027-05-01",
+    "dest": "CTS",
+    "dest_name": "札幌",
+    "flags": [
+     "去程稍晚抵達"
+    ],
+    "key": "TPE-CTS|2027-05-01|2027-05-05",
+    "origin": "TPE",
+    "out": {
+     "airline": "TR",
+     "arr": "17:55",
+     "dep": "13:00",
+     "flight": "TR892",
+     "from": "TPE",
+     "to": "CTS"
+    },
+    "price_pp": 15798,
+    "price_total": 31596,
+    "ret": "2027-05-05",
+    "route": "TPE-CTS",
+    "url": "https://www.google.com/travel/flights/search?tfs=GnISCjIwMjctMDUtMDEoADICSVQyAk1NMgJHSzICSlEyAlRSMgJaRzICSUoyAlVPMgJENzICQUsyAkZEMgJaMjICVkoyAlZaMgJTTDICQlgyAkxKMgJUVzICWkUyAlJTQApIDlgSagUSA1RQRXIFEgNDVFMachIKMjAyNy0wNS0wNSgAMgJJVDICTU0yAkdLMgJKUTICVFIyAlpHMgJJSjICVU8yAkQ3MgJBSzICRkQyAloyMgJWSjICVloyAlNMMgJCWDICTEoyAlRXMgJaRTICUlNADUgPWBRqBRIDQ1RTcgUSA1RQRUICAQFIAZgBAQ&hl=zh-TW&curr=TWD",
+    "verified_at": "2026-12-05T09:21+08:00"
+   }
+  },
+  "TPE-OKJ|2026-12-28|2026-12-31": {
+   "at": "2026-12-05T07:52+08:00",
+   "cal_total": 17724,
+   "deal": null,
+   "short": true,
+   "why": "Google 目前查不到可訂的航班（可能已售完）"
+  },
+  "TPE-OKJ|2027-01-06|2027-01-09": {
+   "at": "2026-12-05T09:21+08:00",
+   "cal_total": 17724,
+   "deal": {
+    "adults": 2,
+    "back": {
+     "airline": "IT",
+     "arr": "17:30",
+     "dep": "15:25",
+     "flight": "IT215",
+     "from": "OKJ",
+     "to": "TPE"
+    },
+    "days": 4,
+    "dep": "2027-01-06",
+    "dest": "OKJ",
+    "dest_name": "岡山",
+    "flags": [
+     "去程稍晚抵達"
+    ],
+    "key": "TPE-OKJ|2027-01-06|2027-01-09",
+    "origin": "TPE",
+    "out": {
+     "airline": "IT",
+     "arr": "14:35",
+     "dep": "11:10",
+     "flight": "IT214",
+     "from": "TPE",
+     "to": "OKJ"
+    },
+    "price_pp": 8862,
+    "price_total": 17724,
+    "ret": "2027-01-09",
+    "route": "TPE-OKJ",
+    "url": "https://www.google.com/travel/flights/search?tfs=GnISCjIwMjctMDEtMDYoADICSVQyAk1NMgJHSzICSlEyAlRSMgJaRzICSUoyAlVPMgJENzICQUsyAkZEMgJaMjICVkoyAlZaMgJTTDICQlgyAkxKMgJUVzICWkUyAlJTQApIDlgSagUSA1RQRXIFEgNPS0oachIKMjAyNy0wMS0wOSgAMgJJVDICTU0yAkdLMgJKUTICVFIyAlpHMgJJSjICVU8yAkQ3MgJBSzICRkQyAloyMgJWSjICVloyAlNMMgJCWDICTEoyAlRXMgJaRTICUlNADUgPWBRqBRIDT0tKcgUSA1RQRUICAQFIAZgBAQ&hl=zh-TW&curr=TWD",
+    "verified_at": "2026-12-05T09:21+08:00"
+   }
+  }
+ },
+ "version": 1
+}

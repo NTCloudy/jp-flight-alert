@@ -1,0 +1,243 @@
+{
+ "checked": {
+  "TPE-CTS|2027-05-08|2027-05-12": {
+   "agoda": {
+    "at": "2026-12-05T17:02+08:00",
+    "price_pp": 24975,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=CTS&arrivalToType=1&departDate=2027-05-08&returnDate=2027-05-12&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-05T17:00+08:00",
+   "google_pp": 23593,
+   "trip": {
+    "at": "2026-12-05T17:02+08:00",
+    "price_pp": 22321,
+    "status": "ok",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=spk&ddate=2027-05-08&rdate=2027-05-12&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-KIX|2027-01-08|2027-01-12": {
+   "agoda": {
+    "at": "2026-12-05T17:02+08:00",
+    "price_pp": 19265,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=KIX&arrivalToType=1&departDate=2027-01-08&returnDate=2027-01-12&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-05T17:00+08:00",
+   "google_pp": 18276,
+   "trip": {
+    "at": "2026-12-05T17:02+08:00",
+    "price_pp": 17884,
+    "status": "ok",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=osa&ddate=2027-01-08&rdate=2027-01-12&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-NRT|2026-12-31|2027-01-04": {
+   "agoda": {
+    "at": "2026-12-04T16:19+08:00",
+    "note": "Agoda 沒有 CX450",
+    "status": "not_found",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=NRT&arrivalToType=1&departDate=2026-12-31&returnDate=2027-01-04&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-04T16:18+08:00",
+   "google_pp": 13721,
+   "trip": {
+    "at": "2026-12-04T16:19+08:00",
+    "price_pp": 14848,
+    "status": "ok",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=tyo&ddate=2026-12-31&rdate=2027-01-04&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-NRT|2027-01-01|2027-01-05": {
+   "agoda": {
+    "at": "2026-12-05T17:01+08:00",
+    "price_pp": 14716,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=NRT&arrivalToType=1&departDate=2027-01-01&returnDate=2027-01-05&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-05T17:00+08:00",
+   "google_pp": 13725,
+   "trip": {
+    "at": "2026-12-05T17:01+08:00",
+    "price_pp": 13567,
+    "status": "ok",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=tyo&ddate=2027-01-01&rdate=2027-01-05&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-OKA|2026-12-13|2026-12-17": {
+   "agoda": {
+    "at": "2026-12-05T17:00+08:00",
+    "price_pp": 11284,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=OKA&arrivalToType=1&departDate=2026-12-13&returnDate=2026-12-17&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-05T17:00+08:00",
+   "google_pp": 12065,
+   "trip": {
+    "at": "2026-12-05T17:00+08:00",
+    "price_pp": 10351,
+    "status": "ok",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=oka&ddate=2026-12-13&rdate=2026-12-17&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  }
+ },
+ "last_run": {
+  "at": "2026-12-05T17:00+08:00",
+  "errors": 0,
+  "targets": 4
+ },
+ "log": [
+  {
+   "at": "2026-11-19T05:24+08:00",
+   "errors": 1,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-19T16:50+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-20T05:33+08:00",
+   "errors": 1,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-20T16:30+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-21T05:04+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-21T16:16+08:00",
+   "errors": 1,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-22T04:04+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-22T15:58+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-23T04:27+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-23T16:59+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-24T08:49+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-24T18:54+08:00",
+   "errors": 2,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-25T07:00+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-25T17:49+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-26T06:37+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-26T17:30+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-27T06:19+08:00",
+   "errors": 1,
+   "targets": 5
+  },
+  {
+   "at": "2026-11-27T17:39+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-28T05:57+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-28T16:53+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-29T04:54+08:00",
+   "errors": 0,
+   "targets": 5
+  },
+  {
+   "at": "2026-11-29T16:50+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-30T05:16+08:00",
+   "errors": 1,
+   "targets": 5
+  },
+  {
+   "at": "2026-11-30T17:50+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-12-01T11:49+08:00",
+   "errors": 0,
+   "targets": 2
+  },
+  {
+   "at": "2026-12-02T12:26+08:00",
+   "errors": 2,
+   "targets": 3
+  },
+  {
+   "at": "2026-12-03T16:59+08:00",
+   "errors": 1,
+   "targets": 4
+  },
+  {
+   "at": "2026-12-04T16:18+08:00",
+   "errors": 0,
+   "targets": 2
+  },
+  {
+   "at": "2026-12-05T05:28+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-12-05T17:00+08:00",
+   "errors": 0,
+   "targets": 4
+  }
+ ],
+ "notified": {},
+ "version": 2
+}
