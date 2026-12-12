@@ -1,0 +1,291 @@
+{
+ "checked": {
+  "TPE-CTS|2027-05-02|2027-05-06": {
+   "agoda": {
+    "at": "2026-12-12T23:37+08:00",
+    "price_pp": 22398,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=CTS&arrivalToType=1&departDate=2027-05-02&returnDate=2027-05-06&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-12T23:34+08:00",
+   "google_pp": 20727,
+   "trip": {
+    "at": "2026-12-12T23:37+08:00",
+    "price_pp": 20261,
+    "status": "ok",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=spk&ddate=2027-05-02&rdate=2027-05-06&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-CTS|2027-06-01|2027-06-06": {
+   "agoda": {
+    "at": "2026-12-12T00:25+08:00",
+    "price_pp": 22202,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=CTS&arrivalToType=1&departDate=2027-06-01&returnDate=2027-06-06&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-12T00:21+08:00",
+   "google_pp": 23102,
+   "trip": {
+    "at": "2026-12-12T00:25+08:00",
+    "note": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"div\").filter(has_text=\"10:10\").filter(has_text=\"15:00\").filter(has_text=\"長榮航空\").filt",
+    "status": "error",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=spk&ddate=2027-06-01&rdate=2027-06-06&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-KIX|2027-01-05|2027-01-08": {
+   "agoda": {
+    "at": "2026-12-12T23:36+08:00",
+    "price_pp": 18123,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=KIX&arrivalToType=1&departDate=2027-01-05&returnDate=2027-01-08&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-12T23:34+08:00",
+   "google_pp": 17044,
+   "trip": {
+    "at": "2026-12-12T23:36+08:00",
+    "note": "Trip.com 沒有 CI153（去程 12,944 起）",
+    "status": "not_found",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=osa&ddate=2027-01-05&rdate=2027-01-08&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-NGO|2027-01-08|2027-01-12": {
+   "agoda": {
+    "at": "2026-12-12T23:37+08:00",
+    "price_pp": 25850,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=NGO&arrivalToType=1&departDate=2027-01-08&returnDate=2027-01-12&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-12T23:34+08:00",
+   "google_pp": 24638,
+   "trip": {
+    "at": "2026-12-12T23:37+08:00",
+    "note": "Trip.com 沒有 JX1839（去程 16,217 起）",
+    "status": "not_found",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=ngo&ddate=2027-01-08&rdate=2027-01-12&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-NRT|2026-12-31|2027-01-04": {
+   "agoda": {
+    "at": "2026-12-12T23:36+08:00",
+    "note": "Agoda 沒有 CX450",
+    "status": "not_found",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=NRT&arrivalToType=1&departDate=2026-12-31&returnDate=2027-01-04&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-12T23:34+08:00",
+   "google_pp": 13730,
+   "trip": {
+    "at": "2026-12-12T23:35+08:00",
+    "price_pp": 13492,
+    "status": "ok",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=tyo&ddate=2026-12-31&rdate=2027-01-04&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-NRT|2027-02-22|2027-02-25": {
+   "agoda": {
+    "at": "2026-12-12T00:23+08:00",
+    "price_pp": 14804,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=NRT&arrivalToType=1&departDate=2027-02-22&returnDate=2027-02-25&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-12T00:21+08:00",
+   "google_pp": 13731,
+   "trip": {
+    "at": "2026-12-12T00:23+08:00",
+    "price_pp": 13270,
+    "status": "ok",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=tyo&ddate=2027-02-22&rdate=2027-02-25&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TPE-OKA|2026-12-20|2026-12-24": {
+   "agoda": {
+    "at": "2026-12-12T23:35+08:00",
+    "price_pp": 10593,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=OKA&arrivalToType=1&departDate=2026-12-20&returnDate=2026-12-24&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-12T23:34+08:00",
+   "google_pp": 10179,
+   "trip": {
+    "at": "2026-12-12T23:35+08:00",
+    "price_pp": 9917,
+    "status": "ok",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=oka&ddate=2026-12-20&rdate=2026-12-24&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  },
+  "TSA-HND|2027-04-11|2027-04-14": {
+   "agoda": {
+    "at": "2026-12-12T00:24+08:00",
+    "price_pp": 19134,
+    "status": "ok",
+    "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TSA&departureFromType=1&arrivalTo=HND&arrivalToType=1&departDate=2027-04-11&returnDate=2027-04-14&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+   },
+   "at": "2026-12-12T00:21+08:00",
+   "google_pp": 17557,
+   "trip": {
+    "at": "2026-12-12T00:23+08:00",
+    "note": "TimeoutError: Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"div\").filter(has_text=\"13:30\").filter(has_text=\"17:45\").filter(has_text=\"全日空航空\").fil",
+    "status": "error",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tsa&acity=tyo&ddate=2027-04-11&rdate=2027-04-14&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+   }
+  }
+ },
+ "last_run": {
+  "at": "2026-12-12T23:34+08:00",
+  "errors": 0,
+  "targets": 5
+ },
+ "log": [
+  {
+   "at": "2026-11-24T18:54+08:00",
+   "errors": 2,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-25T07:00+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-25T17:49+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-26T06:37+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-26T17:30+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-27T06:19+08:00",
+   "errors": 1,
+   "targets": 5
+  },
+  {
+   "at": "2026-11-27T17:39+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-28T05:57+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-28T16:53+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-11-29T04:54+08:00",
+   "errors": 0,
+   "targets": 5
+  },
+  {
+   "at": "2026-11-29T16:50+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-11-30T05:16+08:00",
+   "errors": 1,
+   "targets": 5
+  },
+  {
+   "at": "2026-11-30T17:50+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-12-01T11:49+08:00",
+   "errors": 0,
+   "targets": 2
+  },
+  {
+   "at": "2026-12-02T12:26+08:00",
+   "errors": 2,
+   "targets": 3
+  },
+  {
+   "at": "2026-12-03T16:59+08:00",
+   "errors": 1,
+   "targets": 4
+  },
+  {
+   "at": "2026-12-04T16:18+08:00",
+   "errors": 0,
+   "targets": 2
+  },
+  {
+   "at": "2026-12-05T05:28+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-12-05T17:00+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-12-06T05:16+08:00",
+   "errors": 1,
+   "targets": 2
+  },
+  {
+   "at": "2026-12-06T16:50+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-12-07T05:16+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-12-07T17:48+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-12-08T10:58+08:00",
+   "errors": 0,
+   "targets": 2
+  },
+  {
+   "at": "2026-12-09T03:29+08:00",
+   "errors": 0,
+   "targets": 1
+  },
+  {
+   "at": "2026-12-09T20:44+08:00",
+   "errors": 0,
+   "targets": 4
+  },
+  {
+   "at": "2026-12-10T12:07+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-12-11T08:03+08:00",
+   "errors": 0,
+   "targets": 3
+  },
+  {
+   "at": "2026-12-12T00:21+08:00",
+   "errors": 3,
+   "targets": 5
+  },
+  {
+   "at": "2026-12-12T23:34+08:00",
+   "errors": 0,
+   "targets": 5
+  }
+ ],
+ "notified": {},
+ "version": 2
+}
