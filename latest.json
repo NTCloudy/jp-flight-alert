@@ -1,0 +1,680 @@
+{
+ "config": {
+  "adults": 2,
+  "anomaly_pct": 50,
+  "digest_hour": 18,
+  "digest_max": 10000,
+  "instant_max": 8000,
+  "interval_hours": 3.0
+ },
+ "cooldown_until": "2026-12-19T11:23+08:00",
+ "coverage": 0.99,
+ "deals": [
+  {
+   "adults": 2,
+   "back": {
+    "airline": "JX",
+    "arr": "16:10",
+    "dep": "15:25",
+    "flight": "JX871",
+    "from": "OKA",
+    "to": "TPE"
+   },
+   "category": null,
+   "days": 5,
+   "dep": "2026-12-27",
+   "dest": "OKA",
+   "dest_name": "沖繩",
+   "discount_pct": 18,
+   "flags": [
+    "去程稍晚抵達"
+   ],
+   "key": "TPE-OKA|2026-12-27|2026-12-31",
+   "origin": "TPE",
+   "ota": {
+    "at": "2026-12-19T14:09+08:00",
+    "best": {
+     "name": "Trip.com",
+     "price_pp": 9866,
+     "saving": 317,
+     "site": "trip",
+     "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=oka&ddate=2026-12-27&rdate=2026-12-31&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+    },
+    "sites": {
+     "agoda": {
+      "at": "2026-12-19T14:10+08:00",
+      "price_pp": 10670,
+      "status": "ok",
+      "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=OKA&arrivalToType=1&departDate=2026-12-27&returnDate=2026-12-31&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+     },
+     "trip": {
+      "at": "2026-12-19T14:10+08:00",
+      "price_pp": 9866,
+      "status": "ok",
+      "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=oka&ddate=2026-12-27&rdate=2026-12-31&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+     }
+    }
+   },
+   "out": {
+    "airline": "JX",
+    "arr": "14:15",
+    "dep": "11:40",
+    "flight": "JX870",
+    "from": "TPE",
+    "to": "OKA"
+   },
+   "price_pp": 10183,
+   "price_total": 20366,
+   "ret": "2026-12-31",
+   "route": "TPE-OKA",
+   "url": "https://www.google.com/travel/flights/search?tfs=Gj4SCjIwMjYtMTItMjcoADICQ0kyAkJSMgJKWDICQUUyAkpMMgJOSDICQ1hACkgOWBJqBRIDVFBFcgUSA09LQRo-EgoyMDI2LTEyLTMxKAAyAkNJMgJCUjICSlgyAkFFMgJKTDICTkgyAkNYQA1ID1gUagUSA09LQXIFEgNUUEVCAgEBSAGYAQE&hl=zh-TW&curr=TWD",
+   "verified_at": "2026-12-19T10:04+08:00"
+  },
+  {
+   "adults": 2,
+   "back": {
+    "airline": "CX",
+    "arr": "18:35",
+    "dep": "15:30",
+    "flight": "CX451",
+    "from": "NRT",
+    "to": "TPE"
+   },
+   "category": null,
+   "days": 4,
+   "dep": "2027-02-22",
+   "dest": "NRT",
+   "dest_name": "東京成田",
+   "discount_pct": 17,
+   "flags": [
+    "去程稍晚抵達",
+    "回程稍晚抵達"
+   ],
+   "key": "TPE-NRT|2027-02-22|2027-02-25",
+   "origin": "TPE",
+   "ota": {
+    "at": "2026-12-19T14:09+08:00",
+    "best": {
+     "name": "Trip.com",
+     "price_pp": 12821,
+     "saving": 211,
+     "site": "trip",
+     "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=tyo&ddate=2027-02-22&rdate=2027-02-25&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+    },
+    "sites": {
+     "agoda": {
+      "at": "2026-12-19T14:11+08:00",
+      "price_pp": 14014,
+      "status": "ok",
+      "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=NRT&arrivalToType=1&departDate=2027-02-22&returnDate=2027-02-25&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+     },
+     "trip": {
+      "at": "2026-12-19T14:10+08:00",
+      "price_pp": 12821,
+      "status": "ok",
+      "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=tyo&ddate=2027-02-22&rdate=2027-02-25&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+     }
+    }
+   },
+   "out": {
+    "airline": "CX",
+    "arr": "16:50",
+    "dep": "12:50",
+    "flight": "CX450",
+    "from": "TPE",
+    "to": "NRT"
+   },
+   "price_pp": 13032,
+   "price_total": 26064,
+   "ret": "2027-02-25",
+   "route": "TPE-NRT",
+   "url": "https://www.google.com/travel/flights/search?tfs=Gj4SCjIwMjctMDItMjIoADICQ0kyAkJSMgJKWDICQUUyAkpMMgJOSDICQ1hACkgOWBJqBRIDVFBFcgUSA05SVBo-EgoyMDI3LTAyLTI1KAAyAkNJMgJCUjICSlgyAkFFMgJKTDICTkgyAkNYQA1ID1gUagUSA05SVHIFEgNUUEVCAgEBSAGYAQE&hl=zh-TW&curr=TWD",
+   "verified_at": "2026-12-19T02:51+08:00"
+  },
+  {
+   "adults": 2,
+   "back": {
+    "airline": "NH",
+    "arr": "15:50",
+    "dep": "13:20",
+    "flight": "NH853",
+    "from": "HND",
+    "to": "TSA"
+   },
+   "category": null,
+   "days": 5,
+   "dep": "2027-06-02",
+   "dest": "HND",
+   "dest_name": "東京羽田",
+   "discount_pct": 15,
+   "flags": [
+    "去程稍晚抵達"
+   ],
+   "key": "TSA-HND|2027-06-02|2027-06-06",
+   "origin": "TSA",
+   "ota": {
+    "at": "2026-12-19T14:09+08:00",
+    "best": {
+     "name": "Trip.com",
+     "price_pp": 16226,
+     "saving": 348,
+     "site": "trip",
+     "url": "https://tw.trip.com/flights/showfarefirst?dcity=tsa&acity=tyo&ddate=2027-06-02&rdate=2027-06-06&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+    },
+    "sites": {
+     "agoda": {
+      "at": "2026-12-19T14:11+08:00",
+      "price_pp": 18057,
+      "status": "ok",
+      "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TSA&departureFromType=1&arrivalTo=HND&arrivalToType=1&departDate=2027-06-02&returnDate=2027-06-06&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+     },
+     "trip": {
+      "at": "2026-12-19T14:11+08:00",
+      "price_pp": 16226,
+      "status": "ok",
+      "url": "https://tw.trip.com/flights/showfarefirst?dcity=tsa&acity=tyo&ddate=2027-06-02&rdate=2027-06-06&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+     }
+    }
+   },
+   "out": {
+    "airline": "NH",
+    "arr": "17:45",
+    "dep": "13:30",
+    "flight": "NH852",
+    "from": "TSA",
+    "to": "HND"
+   },
+   "price_pp": 16574,
+   "price_total": 33148,
+   "ret": "2027-06-06",
+   "route": "TSA-HND",
+   "url": "https://www.google.com/travel/flights/search?tfs=Gj4SCjIwMjctMDYtMDIoADICQ0kyAkJSMgJKWDICQUUyAkpMMgJOSDICQ1hACkgOWBJqBRIDVFNBcgUSA0hORBo-EgoyMDI3LTA2LTA2KAAyAkNJMgJCUjICSlgyAkFFMgJKTDICTkgyAkNYQA1ID1gUagUSA0hORHIFEgNUU0FCAgEBSAGYAQE&hl=zh-TW&curr=TWD",
+   "verified_at": "2026-12-19T07:04+08:00"
+  },
+  {
+   "adults": 2,
+   "back": {
+    "airline": "CI",
+    "arr": "16:50",
+    "dep": "14:30",
+    "flight": "CI153",
+    "from": "KIX",
+    "to": "TPE"
+   },
+   "category": null,
+   "days": 4,
+   "dep": "2027-01-05",
+   "dest": "KIX",
+   "dest_name": "大阪關西",
+   "discount_pct": -8,
+   "flags": [
+    "去程稍晚抵達"
+   ],
+   "key": "TPE-KIX|2027-01-05|2027-01-08",
+   "origin": "TPE",
+   "ota": {
+    "at": "2026-12-19T14:09+08:00",
+    "best": {
+     "name": "Agoda",
+     "price_pp": 18064,
+     "saving": -1031,
+     "site": "agoda",
+     "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=KIX&arrivalToType=1&departDate=2027-01-05&returnDate=2027-01-08&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+    },
+    "sites": {
+     "agoda": {
+      "at": "2026-12-19T14:12+08:00",
+      "price_pp": 18064,
+      "status": "ok",
+      "url": "https://www.agoda.com/zh-tw/flights/results?departureFrom=TPE&departureFromType=1&arrivalTo=KIX&arrivalToType=1&departDate=2027-01-05&returnDate=2027-01-08&searchType=2&cabinType=Economy&adults=2&children=0&infants=0&sort=8&currency=TWD&currencyCode=TWD"
+     },
+     "trip": {
+      "at": "2026-12-19T14:12+08:00",
+      "note": "SiteError: 找不到 BR130 的卡片",
+      "status": "error",
+      "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=osa&ddate=2027-01-05&rdate=2027-01-08&triptype=rt&class=y&quantity=2&searchboxarg=t&nonstoponly=on&locale=zh-TW&curr=TWD"
+     }
+    }
+   },
+   "out": {
+    "airline": "BR",
+    "arr": "16:55",
+    "dep": "13:30",
+    "flight": "BR130",
+    "from": "TPE",
+    "to": "KIX"
+   },
+   "price_pp": 17033,
+   "price_total": 34066,
+   "ret": "2027-01-08",
+   "route": "TPE-KIX",
+   "url": "https://www.google.com/travel/flights/search?tfs=Gj4SCjIwMjctMDEtMDUoADICQ0kyAkJSMgJKWDICQUUyAkpMMgJOSDICQ1hACkgOWBJqBRIDVFBFcgUSA0tJWBo-EgoyMDI3LTAxLTA4KAAyAkNJMgJCUjICSlgyAkFFMgJKTDICTkgyAkNYQA1ID1gUagUSA0tJWHIFEgNUUEVCAgEBSAGYAQE&hl=zh-TW&curr=TWD",
+   "verified_at": "2026-12-19T02:51+08:00"
+  }
+ ],
+ "digest_last_date": "2026-12-18",
+ "errors": [],
+ "notified": [],
+ "promos": [
+  {
+   "airlines": [
+    "JX"
+   ],
+   "found_at": "2026-12-15T12:59+08:00",
+   "id": "37a605d15b3b",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLQWxFVTVYRlZSYjdsMzJlZUM3djl5UEJoUnpLQXJ2WjFQalBZa1NqODNyM0pwN19xaVVMRGZlWWpwVE5NVm5DRDVJNjU0cXl1NURVRWp0QXFPaHN0WWc?oc=5",
+   "published": "2026-12-14T18:10+00:00",
+   "source": "WalkerLand 窩客島",
+   "title": "最後3天搶一口價！易遊網「星宇宮古島買機票送住宿」每人6,900元起，下單再抽長程線不限航點機票"
+  },
+  {
+   "airlines": [
+    "CI"
+   ],
+   "found_at": "2026-12-12T06:23+08:00",
+   "id": "79c263049219",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sQ2l3N2FJbFdtLVlfOElldWxKUHUtN2Y0aUJTWEJQUnVUMlljMEZXYXFpSkNITGd0dnFPZGFxSENqY0pQRUlJbXZEOFh5dw?oc=5",
+   "published": "2026-12-11T06:16+00:00",
+   "source": "TVBS新聞",
+   "title": "華航限時促銷8天！香港來回2767元起 虎航增班岡山1799元"
+  },
+  {
+   "airlines": [
+    "JX"
+   ],
+   "found_at": "2026-12-12T06:23+08:00",
+   "id": "81f43e07cbef",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGU5Uk1NNV82Z0wyREk1OXpXYWY3cTZKYzNDd1NZOFpCbUR3WlpacWtDRV9sYW5Tb1JWaTJUbTAzSk1OUGgzdEhoZE4xYmVIZTlZZnc4emJDTjFQSWtWRzJQVEJXSHJQN252X05oUU5TekNXNVp1Q0s1d2ZmMm4talJwX2E?oc=5",
+   "published": "2026-12-11T06:00+00:00",
+   "source": "壹蘋新聞網",
+   "title": "易遊網雙12年終慶開跑出國機票3999元起、星宇宮古島買一送一"
+  },
+  {
+   "airlines": [
+    "CI",
+    "BR"
+   ],
+   "found_at": "2026-12-12T06:23+08:00",
+   "id": "926e81879d9f",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GWk5VblFPUzV6WEtadlpURFJIMEdSSW1HZFpTbDV5VXlXR3BTLWRMdUZuQWE0NFY2bFVaZE1fdW1IRzU0a0xqVm1lWnljcFpSdFhOakNDZHNpd1Y5UlHSAUtBVV95cUxQTXZ3MVYtbUVvak9McW51VEpRb1pCQVFFUHl3S0FLRXNwYVhJWkM2MDVTQzhxUFpOSDd0ODZIV0tUbFp1STF2YnQyanc?oc=5",
+   "published": "2026-12-11T04:47+00:00",
+   "source": "ETtoday新聞雲",
+   "title": "華航限時8天優惠「最低2767元」　長榮飛日本可折購物金"
+  },
+  {
+   "airlines": [
+    "CI"
+   ],
+   "found_at": "2026-12-11T12:44+08:00",
+   "id": "69379115b69f",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GTUt6cUM2MjVqUlp3VGxneEdUanRIZzV6ekRsUXB0Sl9VSHF0eEJaS3FEMWFnX25SWjNFYkdnZmZwa1ZBZXB1VG1OYTLSAVJBVV95cUxOWVlEb05fa0cxS2UtNjlCTmdlaUllbjduTFNTcDg4VzZ3WXhGTG9jRlR3ZGRNN204Uy1WbmpFdE9FYnlKT0VwZTIyNHlkbmtrWjF3?oc=5",
+   "published": "2026-12-11T04:24+00:00",
+   "source": "NOWnews今日新聞",
+   "title": "華航機票優惠最低來回未稅不到3000元　台灣虎航增班岡山航線特價"
+  }
+ ],
+ "routes": {
+  "TPE-AOJ": {
+   "dest": "AOJ",
+   "name": "青森",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-AXT": {
+   "dest": "AXT",
+   "name": "秋田",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-CTS": {
+   "avg30_pp": 24391,
+   "by_days": {
+    "4": 20730,
+    "5": 20730,
+    "6": 20730,
+    "7": 20730,
+    "8": 23604
+   },
+   "by_month": {
+    "2027-03": 23656,
+    "2027-04": 23604,
+    "2027-05": 20730,
+    "2027-06": 20730
+   },
+   "dates": 298,
+   "dest": "CTS",
+   "med_pp": 22404,
+   "min_dep": "2027-05-02",
+   "min_pp": 20730,
+   "min_ret": "2027-05-05",
+   "name": "札幌",
+   "near_miss": {
+    "dep": "2027-05-02",
+    "pp": 20730,
+    "ret": "2027-05-06",
+    "why": "Google 目前查不到可訂的航班（可能已售完）"
+   },
+   "origin": "TPE",
+   "updated": "2026-12-19T16:36+08:00"
+  },
+  "TPE-FSZ": {
+   "dest": "FSZ",
+   "name": "靜岡",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-FUK": {
+   "avg30_pp": 21076,
+   "by_days": {
+    "4": 13001,
+    "5": 13001,
+    "6": 13001,
+    "8": 13001
+   },
+   "by_month": {
+    "2027-01": 13001,
+    "2027-02": 13001,
+    "2027-03": 13001,
+    "2027-04": 18444,
+    "2027-05": 18444,
+    "2027-06": 18444
+   },
+   "dates": 79,
+   "dest": "FUK",
+   "med_pp": 20617,
+   "min_dep": "2027-01-18",
+   "min_pp": 13001,
+   "min_ret": "2027-01-21",
+   "name": "福岡",
+   "near_miss": {
+    "dep": "2027-03-07",
+    "pp": 13001,
+    "ret": "2027-03-11",
+    "why": "Google 目前查不到可訂的航班（可能已售完）"
+   },
+   "origin": "TPE",
+   "updated": "2026-12-19T15:49+08:00"
+  },
+  "TPE-HIJ": {
+   "dest": "HIJ",
+   "name": "廣島",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-HKD": {
+   "dest": "HKD",
+   "name": "函館",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-HNA": {
+   "dest": "HNA",
+   "name": "花卷",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-HND": {
+   "dest": "HND",
+   "name": "東京羽田",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-IBR": {
+   "dest": "IBR",
+   "name": "茨城",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-KIJ": {
+   "dest": "KIJ",
+   "name": "新潟",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-KIX": {
+   "avg30_pp": 15758,
+   "by_days": {
+    "4": 14475,
+    "5": 14714,
+    "6": 14714,
+    "7": 14714,
+    "8": 14714
+   },
+   "by_month": {
+    "2026-12": 15476,
+    "2027-01": 14475,
+    "2027-02": 14976,
+    "2027-03": 15475,
+    "2027-04": 14714,
+    "2027-05": 14714,
+    "2027-06": 14714
+   },
+   "dates": 574,
+   "dest": "KIX",
+   "med_pp": 15446,
+   "min_dep": "2027-01-05",
+   "min_pp": 14475,
+   "min_ret": "2027-01-08",
+   "name": "大阪關西",
+   "origin": "TPE",
+   "updated": "2026-12-19T16:36+08:00"
+  },
+  "TPE-KKJ": {
+   "dest": "KKJ",
+   "name": "北九州",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-KMI": {
+   "dest": "KMI",
+   "name": "宮崎",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-KMJ": {
+   "dest": "KMJ",
+   "name": "熊本",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-KMQ": {
+   "dest": "KMQ",
+   "name": "小松",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-KOJ": {
+   "dest": "KOJ",
+   "name": "鹿兒島",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-MYJ": {
+   "dest": "MYJ",
+   "name": "松山（愛媛）",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-NGO": {
+   "avg30_pp": 17725,
+   "by_days": {
+    "5": 14236,
+    "6": 15224,
+    "7": 14236,
+    "8": 14236
+   },
+   "by_month": {
+    "2026-12": 23102,
+    "2027-01": 14236,
+    "2027-02": 14236,
+    "2027-03": 14236
+   },
+   "dates": 25,
+   "dest": "NGO",
+   "med_pp": 18814,
+   "min_dep": "2027-01-01",
+   "min_pp": 14236,
+   "min_ret": "2027-01-05",
+   "name": "名古屋",
+   "near_miss": {
+    "dep": "2027-01-01",
+    "pp": 14236,
+    "ret": "2027-01-05",
+    "why": "Google 目前查不到可訂的航班（可能已售完）"
+   },
+   "origin": "TPE",
+   "updated": "2026-12-19T16:36+08:00"
+  },
+  "TPE-NRT": {
+   "avg30_pp": 15675,
+   "by_days": {
+    "4": 13030,
+    "5": 13032,
+    "6": 14990,
+    "7": 13032,
+    "8": 13032
+   },
+   "by_month": {
+    "2026-12": 13032,
+    "2027-01": 14510,
+    "2027-02": 13030,
+    "2027-03": 13032,
+    "2027-04": 14992,
+    "2027-05": 14990,
+    "2027-06": 14990
+   },
+   "dates": 518,
+   "dest": "NRT",
+   "med_pp": 15407,
+   "min_dep": "2027-02-22",
+   "min_pp": 13030,
+   "min_ret": "2027-02-25",
+   "name": "東京成田",
+   "origin": "TPE",
+   "updated": "2026-12-19T10:04+08:00"
+  },
+  "TPE-OKA": {
+   "avg30_pp": 12448,
+   "by_days": {
+    "4": 10183,
+    "5": 10183,
+    "6": 10183,
+    "8": 10183
+   },
+   "by_month": {
+    "2026-12": 10183,
+    "2027-01": 10183,
+    "2027-02": 10183,
+    "2027-03": 10183,
+    "2027-04": 10183,
+    "2027-05": 10183,
+    "2027-06": 10183
+   },
+   "dates": 507,
+   "dest": "OKA",
+   "med_pp": 11361,
+   "min_dep": "2027-03-29",
+   "min_pp": 10183,
+   "min_ret": "2027-04-01",
+   "name": "沖繩",
+   "origin": "TPE",
+   "updated": "2026-12-19T16:36+08:00"
+  },
+  "TPE-OKJ": {
+   "dest": "OKJ",
+   "name": "岡山",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-SDJ": {
+   "dest": "SDJ",
+   "name": "仙台",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-TAK": {
+   "dest": "TAK",
+   "name": "高松",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-TOY": {
+   "dest": "TOY",
+   "name": "富山",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TPE-UKB": {
+   "dest": "UKB",
+   "name": "神戶",
+   "no_service": true,
+   "origin": "TPE",
+   "recheck": "2026-12-21"
+  },
+  "TSA-HND": {
+   "avg30_pp": 19585,
+   "by_days": {
+    "4": 16573,
+    "5": 16573,
+    "6": 16574,
+    "7": 16574,
+    "8": 16574
+   },
+   "by_month": {
+    "2026-12": 63395,
+    "2027-01": 63395,
+    "2027-02": 47426,
+    "2027-03": 20074,
+    "2027-04": 16574,
+    "2027-05": 16574,
+    "2027-06": 16573
+   },
+   "dates": 350,
+   "dest": "HND",
+   "med_pp": 19324,
+   "min_dep": "2027-06-01",
+   "min_pp": 16573,
+   "min_ret": "2027-06-04",
+   "name": "東京羽田",
+   "origin": "TSA",
+   "updated": "2026-12-19T16:36+08:00"
+  }
+ },
+ "run": {
+  "failures": 0,
+  "ok": true,
+  "rate_limited": false,
+  "requests": 61,
+  "skipped_cooldown": false,
+  "suspect_empty": 19,
+  "tasks_done": 11,
+  "tasks_due": 23,
+  "verified": 3
+ },
+ "stats": {
+  "rate_limited_24h": 1,
+  "requests_24h": 561,
+  "runs_24h": 10,
+  "success_rate_24h": "100%"
+ },
+ "updated": "2026-12-19T16:36+08:00"
+}
